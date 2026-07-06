@@ -1,0 +1,61 @@
+name: バグ報告
+description: 不具合や予期しない動作を報告できます。
+title: "[バグ報告]: "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        バグのご報告ありがとうございます！問題の迅速な解決のため、以下の項目にできるだけ詳しくご記入ください。
+  - type: textarea
+    id: description
+    attributes:
+      label: バグの概要
+      description: 何が問題なのか、どのような不具合が発生しているかを簡潔に説明してください。
+      placeholder: 例）サーバーに接続した際に、特定のコマンドを実行するとエラーが発生して切断される。
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: 再現手順
+      description: 不具合を再現するための具体的な手順を教えてください。
+      placeholder: |
+        1. '...' にアクセスする
+        2. '...' ボタンをクリックする
+        3. '...' コマンドを実行する
+        4. エラーが発生する
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: 期待される動作
+      description: 本来どうなるべきだったのか、期待していた動作を説明してください。
+    validations:
+      required: true
+  - type: textarea
+    id: environment
+    attributes:
+      label: 実行環境
+      description: 不具合が発生した環境について教えてください。
+      placeholder: |
+        - OS: Windows 11 / macOS / Ubuntu
+        - クライアントバージョン: v26.1.2
+        - Modの有無
+    validations:
+      required: false
+  - type: textarea
+    id: logs
+    attributes:
+      label: ログやスクリーンショット
+      description: エラーメッセージのログや、状況がわかるスクリーンショットがあればここに貼り付けてください。
+    validations:
+      required: false
+  - type: textarea
+    id: additional-context
+    attributes:
+      label: その他・補足情報
+      description: その他に伝えておきたい情報や気がついた点があればご記入ください。
+    validations:
+      required: false
